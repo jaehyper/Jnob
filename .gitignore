@@ -1,0 +1,16 @@
+# Build output
+bin/
+obj/
+
+# Rider / VS
+.vs/
+.idea/
+*.user
+
+# Local publish artifacts
+publish/
+*.exe
+
+# OS junk
+Thumbs.db
+.DS_Store

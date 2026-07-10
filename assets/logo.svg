@@ -1,0 +1,45 @@
+<svg width="200" height="205" viewBox="0 0 200 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Jnob logo">
+  <defs>
+    <linearGradient id="wallG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ADB3BA"/>
+      <stop offset="0.5" stop-color="#F3F5F7"/>
+      <stop offset="1" stop-color="#ADB3BA"/>
+    </linearGradient>
+    <linearGradient id="baseG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A6ACB3"/>
+      <stop offset="1" stop-color="#868C93"/>
+    </linearGradient>
+    <linearGradient id="faceG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#EEF0F2"/>
+      <stop offset="1" stop-color="#D3D8DD"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="100" cy="188" rx="82" ry="11" fill="#000000" opacity="0.14"/>
+
+  <rect x="20" y="78" width="160" height="74" fill="url(#wallG)"/>
+  <ellipse cx="100" cy="152" rx="80" ry="28" fill="url(#baseG)"/>
+
+  <g stroke="#7E848C" stroke-opacity="0.45" stroke-width="1.4">
+    <line x1="32" y1="84" x2="32" y2="150"/>
+    <line x1="42" y1="84" x2="42" y2="150"/>
+    <line x1="52" y1="84" x2="52" y2="150"/>
+    <line x1="62" y1="84" x2="62" y2="150"/>
+    <line x1="72" y1="84" x2="72" y2="150"/>
+    <line x1="82" y1="84" x2="82" y2="150"/>
+    <line x1="92" y1="84" x2="92" y2="150"/>
+    <line x1="102" y1="84" x2="102" y2="150"/>
+    <line x1="112" y1="84" x2="112" y2="150"/>
+    <line x1="122" y1="84" x2="122" y2="150"/>
+    <line x1="132" y1="84" x2="132" y2="150"/>
+    <line x1="142" y1="84" x2="142" y2="150"/>
+    <line x1="152" y1="84" x2="152" y2="150"/>
+    <line x1="162" y1="84" x2="162" y2="150"/>
+  </g>
+
+  <ellipse cx="100" cy="78" rx="80" ry="30" fill="url(#faceG)" stroke="#CBD0D6" stroke-width="1.2"/>
+  <ellipse cx="100" cy="78" rx="56" ry="21" fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1"/>
+  <ellipse cx="100" cy="78" rx="36" ry="13" fill="none" stroke="#C4CACF" stroke-opacity="0.8" stroke-width="1"/>
+  <rect x="96" y="54" width="8" height="18" rx="4" fill="#9AA1A9"/>
+</svg>
