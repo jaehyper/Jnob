@@ -6,6 +6,10 @@
 
 <p align="center">Per-app volume control for your keyboard knob, on Windows 11.</p>
 
+<p align="center">
+  <img src="assets/demo.gif" width="480" alt="Jnob demo">
+</p>
+
 ---
 
 A normal volume knob only changes the **master** volume. **Jnob** lets you point the knob at
